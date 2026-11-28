@@ -106,7 +106,7 @@
             "language": "Python",
             "license": "BSD-3-Clause",
             "last_commit": "2026-11-22T19:48:42Z",
-            "open_issues": 90,
+            "open_issues": 93,
             "owner": "online-ml",
             "repo": "river",
             "stars": 6157,
@@ -5229,7 +5229,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T00:32:11.287Z",
+    "last_updated": "2026-11-28T22:46:51.595Z",
     "original_repository_info": {
       "archived": false,
       "description": "A professionally curated list of awesome Conformal Prediction videos, tutorials, books, papers, PhD and MSc theses, articles and open-source libraries.",
