@@ -105,11 +105,11 @@
             "id": 167388434,
             "language": "Python",
             "license": "BSD-3-Clause",
-            "last_commit": "2026-11-22T19:48:42Z",
-            "open_issues": 95,
+            "last_commit": "2026-11-30T19:06:21Z",
+            "open_issues": 93,
             "owner": "online-ml",
             "repo": "river",
-            "stars": 6159,
+            "stars": 6162,
             "topics": [
               "concept-drift",
               "data-science",
@@ -213,7 +213,7 @@
             "open_issues": 7,
             "owner": "deel-ai",
             "repo": "puncc",
-            "stars": 414,
+            "stars": 415,
             "topics": [
               "conformal-inference",
               "conformal-prediction",
@@ -2369,7 +2369,7 @@
             "open_issues": 7,
             "owner": "deel-ai",
             "repo": "puncc",
-            "stars": 414,
+            "stars": 415,
             "topics": [
               "conformal-inference",
               "conformal-prediction",
@@ -5229,7 +5229,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T23:07:01.845Z",
+    "last_updated": "2026-12-01T07:42:28.523Z",
     "original_repository_info": {
       "archived": false,
       "description": "A professionally curated list of awesome Conformal Prediction videos, tutorials, books, papers, PhD and MSc theses, articles and open-source libraries.",
@@ -5241,7 +5241,7 @@
       "open_issues": 8,
       "owner": "valeman",
       "repo": "awesome-conformal-prediction",
-      "stars": 1349,
+      "stars": 1350,
       "topics": [
         "ai",
         "awesome",
