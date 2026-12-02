@@ -152,13 +152,13 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 
 ## Conformal Prediction Libraries in Python
 
-1. [River](https://github.com/online-ml/river/blob/0506ad73e45403638f13d66c6b2d71920d307461/river/conf/jackknife.py#L9) ⭐ 6,162 | 🐛 93 | 🌐 Python | 📅 2026-11-30 2022
+1. [River](https://github.com/online-ml/river/blob/0506ad73e45403638f13d66c6b2d71920d307461/river/conf/jackknife.py#L9) ⭐ 6,164 | 🐛 91 | 🌐 Python | 📅 2026-12-02 2022
 2. [Conformalized density- and distance-based anomaly detection in time-series data (KNN-CAD)](https://github.com/numenta/NAB/tree/master/nab/detectors/knncad) ⭐ 2,117 | 🐛 45 | 🌐 Jupyter Notebook | 📅 2024-12-03 by Evgeny Burnaev, Vladislav Ishimtsev (2016). Top #3 winning solution in Numenta competition
 3. [TorchCP - A library for conformal prediction](https://github.com/ml-stat-Sustech/TorchCP) ⭐ 481 | 🐛 13 | 🌐 Python | 📅 2026-08-05
 4. [Nonconformist](https://github.com/donlnz/nonconformist) ⭐ 479 | 🐛 20 | 🌐 Python | 📅 2021-03-20 by Henrik Linusson (2015)
 5. [Puncc (Predictive uncertainty calibration and conformalization)](https://github.com/deel-ai/puncc) ⭐ 415 | 🐛 7 | 🌐 Python | 📅 2026-11-19 [paper](https://proceedings.mlr.press/v204/mendil23a/mendil23a.pdf) [slides](https://cml.rhul.ac.uk/copa2023/presentations/COPA_2023_mouhcine_mendil_puncc.pdf)
 6. <https://github.com/mikekeith52/scalecast> ⭐ 354 | 🐛 2 | 🌐 Python | 📅 2026-10-12 🕒
-7. [Conformalized Quantile Regression](https://github.com/yromano/cqr) ⭐ 327 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-10-27 by Yaniv Romano (2019)
+7. [Conformalized Quantile Regression](https://github.com/yromano/cqr) ⭐ 328 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-10-27 by Yaniv Romano (2019)
 8. [Conformal Predictions from Scratch in Numpy](https://github.com/joneswack/conformal-predictions-from-scratch) ⭐ 229 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-01-14 by Jones Wacker (2023)
 9. [venn-abers](https://github.com/ip200/venn-abers) ⭐ 208 | 🐛 1 | 🌐 Python | 📅 2026-09-02 by Ivan Petej (2024). Python calibration for binary and multiclass classifiers. [Foundational Venn–Abers paper](https://proceedings.mlr.press/r12/holloway14a.html) · [Multiclass extension by Valery Manokhin](https://proceedings.mlr.press/v60/manokhin17a.html)
 10. [EnbPI](https://github.com/hamrel-cxu/EnbPI) ⭐ 134 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2023-11-25 by Chen Xu (2021) 🕒   [Paper](https://proceedings.mlr.press/v139/xu21h.html)
@@ -167,7 +167,7 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 13. [MFLES - Gradient Boosted Decomposition for time series forecasting](https://github.com/tblume1992/MFLES) ⭐ 114 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-02-18 by Tyler Blume (2024) 🕒
 14. [confopt - A Library for Conformal Hyperparameter Tuning](https://github.com/rick12000/confopt) ⭐ 106 | 🐛 0 | 🌐 Python | 📅 2025-11-24 by Ricardo Doyle (2024) [paper](https://arxiv.org/abs/2207.03017)
 15. [Ensemble Conformalized Quantile Regression for Probabilistic Time Series Forecasting](https://github.com/FilippoMB/Ensemble-Conformalized-Quantile-Regression) ⭐ 105 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2025-03-15 Vilde Jensen, Filippo Maria Bianchi and Stian Norman Anfinsen (2022) 🕒
-16. [calibrated-explanations - Calibrated Explanations for Machine Learning Models using Venn-Abers and Conformal Predictive Systems](https://github.com/Moffran/calibrated_explanations) ⭐ 79 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-11-27 by Helena Löfström (2023)
+16. [calibrated-explanations - Calibrated Explanations for Machine Learning Models using Venn-Abers and Conformal Predictive Systems](https://github.com/Moffran/calibrated_explanations) ⭐ 80 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-12-02 by Helena Löfström (2023)
 17. [Venn-ABERS Predictor](https://github.com/ptocca/VennABERS) ⭐ 79 | 🐛 2 | 🌐 Python | 📅 2026-10-28 by Paolo Toccaceli (2019) [Paper](https://proceedings.neurips.cc/paper/2015/hash/a9a1d5317a33ae8cef33961c34144f84-Abstract.html)
 18. [Conformal time-series forecasting](https://github.com/kamilest/conformal-rnn) ⚠️ Archived by Kamile ̇ Stankeviciute (Cambridge, NeurIPS 2021) 🕒
 19. [nonconform](https://github.com/OliverHennhoefer/nonconform) ⭐ 58 | 🐛 0 | 🌐 Python | 📅 2026-11-27 by Oliver Hennhöfer. Python tools for conformal anomaly detection. [COPA 2026 paper](https://proceedings.mlr.press/v329/hennhofer26a.html)
@@ -198,7 +198,7 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 
 ## Conformal Prediction Libraries in R
 
-1. [Conformal Inference R Project](https://github.com/ryantibs/conformal) ⭐ 253 | 🐛 13 | 🌐 R | 📅 2024-08-21 maintained by Ryan Tibshirani (2016)
+1. [Conformal Inference R Project](https://github.com/ryantibs/conformal) ⭐ 254 | 🐛 13 | 🌐 R | 📅 2024-08-21 maintained by Ryan Tibshirani (2016)
 2. [conformalForecast](https://github.com/xqnwang/conformalForecast) ⭐ 46 | 🐛 0 | 🌐 R | 📅 2026-11-08 🕒   (2024)
 3. [Conformal: an R package to calculate prediction errors in the conformal prediction framework](https://github.com/isidroc/conformal/) ⭐ 32 | 🐛 3 | 🌐 R | 📅 2019-08-01 by Isidro Cortes, 2019
 4. [caretForecast - Conformal Time Series Forecasting Using State of Art Machine Learning Algorithms](https://github.com/Akai01/caretForecast) ⭐ 30 | 🐛 1 | 🌐 R | 📅 2026-01-31
@@ -582,7 +582,7 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 7. [Conformal Inference with Tidymodels](https://topepo.github.io/posit-2023-conformal/#/title-slide) by Max Kuhn (posit conference 2023)
 8. [Leveraging Conformal Prediction for Calibrated Probabilistic Time Series Forecasts to Accelerate the Renewable Energy Transition](https://speakerdeck.com/ingevandenende/leveraging-conformal-prediction-for-calibrated-probabilistic-time-series-forecasts-to-accelerate-the-renewable-energy-transition) by Inge van den Ende (Dexter Energy, 2023).  🕒
 9. [crepes: a Python Package for Conformal Regressors and Predictive Systems](https://cml.rhul.ac.uk/copa2022/presentations/COPA_2022_Presentation__crepes.pdf) by Henrik Bostroem (KTH, Sweden, 2022)
-10. [Conformal Prediction: an Introduction](https://github.com/online-ml/river/files/10098389/Conformal_Prediction_Presentation.pdf) ⭐ 6,162 | 🐛 93 | 🌐 Python | 📅 2026-11-30 by Leo Andeol (2022)
+10. [Conformal Prediction: an Introduction](https://github.com/online-ml/river/files/10098389/Conformal_Prediction_Presentation.pdf) ⭐ 6,164 | 🐛 91 | 🌐 Python | 📅 2026-12-02 by Leo Andeol (2022)
 11. [EnbPI poster](https://sites.gatech.edu/chenxu97/files/2023/01/EnbPI_poster.pdf) by Chen Xu, Yao Xie (2021)
 12. [Conformal Regressors and Predictive Systems – a Gentle Introduction](https://cml.rhul.ac.uk/copa2022/presentations/COPA_2022_Presentation__Conformal_Regressors_and_Predictive_Systems___a_Gentle_Introduction.pdf) by Henrik Bostroem (KTH, Sweden, 2022)
 13. [Applications of Conformal Predictors](https://cml.rhul.ac.uk/copa2022/presentations/lars_ernst.pdf) by Ernst Ahlberg and Lars Carlsson (Stena Line, 2022)
@@ -607,7 +607,7 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 ## Conformal Prediction Papers
 
 1. [PUNCC: a Python Library for Predictive Uncertainty Calibration and Conformalization](https://proceedings.mlr.press/v204/mendil23a/mendil23a.pdf) [slides](https://cml.rhul.ac.uk/copa2023/presentations/COPA_2023_mouhcine_mendil_puncc.pdf) [code](https://github.com/deel-ai/puncc) ⭐ 415 | 🐛 7 | 🌐 Python | 📅 2026-11-19
-2. [Conformalized Quantile Regression](https://arxiv.org/abs/1905.03222) by Yaniv Romano, Evan Patterson, Emmanuel J. Candès (Stanford, 2019) [code](https://github.com/yromano/cqr) ⭐ 327 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-10-27 [project](https://sites.google.com/view/cqr) 🔥
+2. [Conformalized Quantile Regression](https://arxiv.org/abs/1905.03222) by Yaniv Romano, Evan Patterson, Emmanuel J. Candès (Stanford, 2019) [code](https://github.com/yromano/cqr) ⭐ 328 | 🐛 4 | 🌐 Jupyter Notebook | 📅 2026-10-27 [project](https://sites.google.com/view/cqr) 🔥
 3. [Prediction-Powered Inference](https://arxiv.org/pdf/2301.09633.pdf) by Anastasios N. Angelopoulos, Stephen Bates, Clara Fannjiang, Michael I. Jordan, Tijana Zrnic (Universify of Berkeley, 2022) [code](https://github.com/aangelopoulos/ppi_py) ⭐ 311 | 🐛 7 | 🌐 Python | 📅 2026-04-10
 4. [Conformal PID Control for Time Series Prediction](https://arxiv.org/abs/2307.16895) by Anastasios N. Angelopoulos, Emmanuel J. Candes, Ryan J. Tibshirani (Berkeley/Stanford, NeurIPS2023) [code](https://github.com/aangelopoulos/conformal-time-series) ⭐ 151 | 🐛 1 | 🌐 Jupyter Notebook | 📅 2023-11-30
 5. [CONffusion: CONFIDENCE INTERVALS FOR DIFFUSION MODELS](https://arxiv.org/pdf/2211.09795.pdf) [Project](https://horwitz.ai/conffusion/)[Code](https://github.com/eliahuhorwitz/Conffusion) ⭐ 143 | 🐛 0 | 🌐 Python | 📅 2022-11-27 by Eliahu Horwitz,  Yedid Hoshen (Hebrew University of Jerusalem, 2022)
@@ -615,7 +615,7 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 7. [Ensemble Conformalized Quantile Regression for
    Probabilistic Time Series Forecasting](https://arxiv.org/pdf/2202.08756v1.pdf) by Vilde Jensen, Filippo Maria Bianchi, Stian Norman Anfinsen (Arctic University of Norway, 2022) 🕒   [Python Code](https://github.com/FilippoMB/Ensemble-Conformalized-Quantile-Regression) ⭐ 105 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2025-03-15
 8. [Uncertainty Quantification over Graph with Conformalized Graph Neural Networks](https://arxiv.org/abs/2305.14535) by Kexin Huang, Ying Jin, Emmanuel Candes, Jure Leskovec (Stanford, 2023) [code](https://github.com/snap-stanford/conformalized-gnn) ⭐ 89 | 🐛 0 | 🌐 Python | 📅 2023-09-27
-9. [Calibrated Explanations: with Uncertainty Information and Counterfactuals](https://arxiv.org/pdf/2305.02305.pdf) by Helena Löfström, Tuwe Löfström, Ulf Johansson, Cecilia S ̈onstr ̈od (2023) [Code](https://github.com/Moffran/calibrated_explanations) ⭐ 79 | 🐛 10 | 🌐 Jupyter Notebook | 📅 2026-11-27
+9. [Calibrated Explanations: with Uncertainty Information and Counterfactuals](https://arxiv.org/pdf/2305.02305.pdf) by Helena Löfström, Tuwe Löfström, Ulf Johansson, Cecilia S ̈onstr ̈od (2023) [Code](https://github.com/Moffran/calibrated_explanations) ⭐ 80 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2026-12-02
 10. [Conformal Prediction With Conditional Guarantees](https://arxiv.org/pdf/2305.12616.pdf) by Isaac Gibbs, John Cherian, Emmanuel Candes (Stanford, 2023) [code](https://github.com/jjcherian/conditional-conformal) ⭐ 73 | 🐛 3 | 🌐 Jupyter Notebook | 📅 2025-10-07
 11. [Federated Conformal Predictors for Distributed Uncertainty Quantification](https://arxiv.org/pdf/2305.17564.pdf) by Charles Lu, Yaodong Yu, Sai Praneeth Karimireddy, Michael I. Jordan, Ramesh Raskar (MIT/Berkeley, 2023) [code](https://github.com/bhaweshiitk/ConformalLLM) ⭐ 69 | 🐛 2 | 🌐 Jupyter Notebook | 📅 2024-06-21 [video](https://www.youtube.com/watch?v=Ess8_S4avW4)
 12. [Rapid Traversal of Ultralarge Chemical Space using Machine Learning Guided Docking Screens](https://chemrxiv.org/engage/chemrxiv/article-details/6456778807c3f02937503688) by Andreas Luttens, Israel Cabeza de Vaca, Leonard Sparring, Ulf Norinder, Jens Carlsson (2023) [Code](https://github.com/carlssonlab/conformalpredictor) ⭐ 69 | 🐛 3 | 🌐 Python | 📅 2025-01-20 [Datasets](https://zenodo.org/record/7903161)
@@ -632,7 +632,7 @@ print(f"Mean interval width: {np.mean(upper - lower):.2f}")
 22. [Conformal Validity Guarantees Exist for Any Data Distribution](https://arxiv.org/abs/2405.06627) by Drew Prinster, Samuel Stanton, Anqi Liu, Suchi Saria (John Hopkins University Genentech, 2024) [code](https://github.com/drewprinster/conformal-mfcs) ⭐ 29 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-06-28 💎💎💎💎💎
 23. [Robust Uncertainty Quantification using Conformalised Monte Carlo Prediction](https://arxiv.org/pdf/2308.09647.pdf) [Code](https://github.com/team-daniel/MC-CP) ⭐ 29 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-05-22 by Daniel Bethell, Simos Gerasimou, Radu Calinescu (University of York, 2023) [article](https://daniel-bethell.co.uk/posts/mccp) [code](https://github.com/team-daniel/MC-CP) ⭐ 29 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2025-05-22
 24. [Bayesian Optimization with Conformal Coverage Guarantees](https://arxiv.org/pdf/2210.12496.pdf) by Samuel Stanton, Wesley Maddox and Andrew Gordon Wilson (Genentech, New York University, 2022) [Code](https://github.com/samuelstanton/conformal-bayesopt) ⭐ 29 | 🐛 1 | 🌐 Python | 📅 2022-10-28
-25. [Conformal Semantic Image Segmentation: Post-hoc Quantification of Predictive Uncertainty](https://openaccess.thecvf.com/content/CVPR2024W/SAIAD/html/Mossina_Conformal_Semantic_Image_Segmentation_Post-hoc_Quantification_of_Predictive_Uncertainty_CVPRW_2024_paper.html) by Luca Mossina, Joseba Dalmau, Léo Andéol (IRT Saint Exupery, Toulouse; Institut de Mathe ́matiques de Toulouse; Toulouse, SNCF,France) [code](https://github.com/deel-ai-papers/conformal-segmentation) ⭐ 28 | 🐛 0 | 🌐 Python | 📅 2024-12-09
+25. [Conformal Semantic Image Segmentation: Post-hoc Quantification of Predictive Uncertainty](https://openaccess.thecvf.com/content/CVPR2024W/SAIAD/html/Mossina_Conformal_Semantic_Image_Segmentation_Post-hoc_Quantification_of_Predictive_Uncertainty_CVPRW_2024_paper.html) by Luca Mossina, Joseba Dalmau, Léo Andéol (IRT Saint Exupery, Toulouse; Institut de Mathe ́matiques de Toulouse; Toulouse, SNCF,France) [code](https://github.com/deel-ai-papers/conformal-segmentation) ⭐ 29 | 🐛 0 | 🌐 Python | 📅 2024-12-09
 26. [Error-quantified Conformal Inference for Time Series](https://arxiv.org/abs/2502.00818) by Junxi Wu, Dongjian Hu, Yajie Bao, Shu-Tao Xia, Changliang Zou (Nankai University, Tsinghua University, China, 2025) 🕒  [code](https://github.com/creator-xi/Error-quantified-Conformal-Inference) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2025-02-02
 27. [Bellman Conformal Inference: Calibrating Prediction Intervals For Time Series](https://arxiv.org/abs/2402.05203) by Zitong Yang, Emmanuel Candès, Lihua Lei (Stanford, 2024)  🕒   [code](https://github.com/ZitongYang/bellman-conformal-inference) ⭐ 26 | 🐛 0 | 🌐 Jupyter Notebook | 📅 2024-02-09
 28. [Conformal Predictive Systems Under Covariate Shift](https://arxiv.org/abs/2404.15018) by Jef Jonkers, Glenn Van Wallendael, Luc Duchateau, Sofie Van Hoecke (hent University, Belgium) [code](https://github.com/predict-idlab/crepes-weighted) ⭐ 26 | 🐛 0 | 🌐 Python | 📅 2025-02-18
@@ -1552,4 +1552,4 @@ Use [CITATION.cff](docs/CITATION.cff) or the [Zenodo record](https://doi.org/10.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
